@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HYL Service - Plateforme de Voitures Luxe</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+   <!-- HEADER -->
+<header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-car"></i> HYL Service</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">ACCUEIL</a></li>
+                <li><a href="acheter.html">ACHETER</a></li>
+                <li><a href="vendre.html">VENDRE</a></li>
+                <li><a href="reprise.html">REPRISE</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        PLUS <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+                        <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+                        <li><a href="Admin.html"><i class="fas fa-info-circle"></i>Admin</a></li>
+                       
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+    <!-- ==================== HERO SECTION PROFESSIONNEL ==================== -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="images/car-hero.jpg" alt="Voiture Luxe Mercedes">
+        </div>
+        <div class="hero-overlay"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <!-- CONTENU GAUCHE -->
+                <div class="hero-text-box">
+                    <div class="hero-label">
+                        <span>Bienvenue chez HYL Service</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Trouvez Votre<br>
+                        <span class="highlight">Voiture Idéale</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Plateforme de confiance pour l'achat et la vente<br>
+                        de voitures d'occasion haut de gamme au Maroc
+                    </p>
+
+                    <!-- STATISTIQUES -->
+                    <div class="stats-mini">
+                        <div class="stat-mini">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Véhicules</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-number">12 mois</span>
+                            <span class="stat-label">Garantie</span>
+                        </div>
+                    </div>
+
+                    <!-- BOUTONS D'ACTION -->
+                    <div class="hero-buttons">
+                        <a href="acheter.html" class="btn btn-primary">
+                            <i class="fas fa-search"></i>
+                            Acheter
+                        </a>
+                        <a href="vendre.html" class="btn btn-secondary">
+                            <i class="fas fa-tag"></i>
+                            Vendre
+                        </a>
+                    </div>
+
+                    <!-- AVANTAGES -->
+                    <div class="hero-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Véhicules inspectés et garantis</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Prix transparents et justes</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Support client 24/7</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ENCADRÉ DROIT (Recherche rapide) -->
+                <div class="hero-search-box">
+                    <h3>Recherche Rapide</h3>
+                    <form class="quick-search">
+                        <div class="search-input">
+                            <label>Marque</label>
+                            <select>
+                                <option>Toutes les marques</option>
+                                <option>Mercedes</option>
+                                <option>BMW</option>
+                                <option>Audi</option>
+                                <option>Toyota</option>
+                                <option>Renault</option>
+                                <option>Peugeot</option>
+                            </select>
+                        </div>
+
+                        <div class="search-input">
+                            <label>Budget</label>
+                            <select>
+                                <option>Tous les budgets</option>
+                                <option>0 - 50,000 DH</option>
+                                <option>50,000 - 100,000 DH</option>
+                                <option>100,000 - 200,000 DH</option>
+                                <option>200,000+ DH</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-search">
+                            <i class="fas fa-search"></i> Chercher
+                        </button>
+                    </form>
+
+                    <div class="search-info">
+                        <p><i class="fas fa-info-circle"></i> Trouvez votre voiture en 2 minutes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CATÉGORIES ==================== -->
+    <section class="categories">
+        <div class="container">
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Acheter une Voiture</h3>
+                    <p>Parcourez notre sélection de véhicules vérifiés</p>
+                    <a href="acheter.html" class="cat-link">Explorer <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Vendre Votre Voiture</h3>
+                    <p>Obtenez une estimation gratuite en 2 minutes</p>
+                    <a href="vendre.html" class="cat-link">Évaluer <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Service de Reprise</h3>
+                    <p>Nous reprenons votre ancien véhicule</p>
+                    <a href="reprise.html" class="cat-link">Demander <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VÉHICULES PHARES ==================== -->
+    <section class="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2>Véhicules Phares</h2>
+                <a href="acheter.html" class="view-all">Voir tous <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="vehicles-grid" id="featuredCars">
+                <!-- JS chargera les voitures -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== POURQUOI NOUS ==================== -->
+    <section class="why-us">
+        <div class="container">
+            <h2>Pourquoi HYL Service ?</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>100% Sécurisé</h3>
+                    <p>Tous nos véhicules sont inspectés, testés et garantis 12 mois</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Rapide & Transparent</h3>
+                    <p>Processus simple et transparent, achetez en quelques jours</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Meilleurs Prix</h3>
+                    <p>Prix justes, sans frais cachés, négociation possible</p>
+                </div>
+
+                
+              
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATISTIQUES ==================== -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>500+</h3>
+                    <p>Véhicules en Stock</p>
+                </div>
+                <div class="stat-box">
+                    <h3>10K+</h3>
+                    <p>Clients Satisfaits</p>
+                </div>
+                <div class="stat-box">
+                    <h3>98%</h3>
+                    <p>Taux de Satisfaction</p>
+                </div>
+                <div class="stat-box">
+                    <h3>24/7</h3>
+                    <p>Support Client</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA FINAL ==================== -->
+    <section class="cta-final">
+        <div class="container">
+            <h2>Prêt à Trouver Votre Voiture ?</h2>
+            <p>Rejoignez les milliers de clients satisfaits</p>
+            <div class="final-buttons">
+                <a href="acheter.html" class="btn btn-gold">
+                    <i class="fas fa-car"></i> Voir les Véhicules
+                </a>
+                <a href="contact.html" class="btn btn-outline">
+                    <i class="fas fa-phone"></i> Nous Contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HYL Service</h4>
+                    <p>Votre plateforme de confiance pour les voitures d'occasion</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Accès Rapide</h4>
+                    <ul>
+                        <li><a href="acheter.html">Acheter</a></li>
+                        <li><a href="vendre.html">Vendre</a></li>
+                        <li><a href="reprise.html">Reprise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> +212 6 XX XX XX XX</p>
+                    <p><i class="fas fa-envelope"></i> contact@hylservice.ma</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HYL Service. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- DARK MODE -->
+    <button class="dark-toggle" id="darkBtn">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

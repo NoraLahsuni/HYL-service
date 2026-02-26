@@ -1,0 +1,49 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "marque": "Toyota",
+      "modele": "Corolla",
+      "annee": 2020,
+      "prix": 15000,
+      "kilometrage": 50000,
+      "carburant": "Essence",
+      "transmission": "Automatique",
+      "description": "Très bon état, révision complète",
+      "image": "https://via.placeholder.com/400x300?text=Toyota+Corolla",
+      "vendeur": "Jean Dupont",
+      "email": "jean@example.com",
+      "telephone": "06 12 34 56 78"
+    },
+    {
+      "id": 2,
+      "marque": "Peugeot",
+      "modele": "308",
+      "annee": 2019,
+      "prix": 12000,
+      "kilometrage": 75000,
+      "carburant": "Diesel",
+      "transmission": "Manuelle",
+      "description": "Bon état général",
+      "image": "https://via.placeholder.com/400x300?text=Peugeot+308",
+      "vendeur": "Marie Martin",
+      "email": "marie@example.com",
+      "telephone": "06 23 45 67 89"
+    },
+    {
+      "id": 3,
+      "marque": "Renault",
+      "modele": "Clio",
+      "annee": 2021,
+      "prix": 14000,
+      "kilometrage": 30000,
+      "carburant": "Essence",
+      "transmission": "Automatique",
+      "description": "Excellent état, très peu utilisée",
+      "image": "https://via.placeholder.com/400x300?text=Renault+Clio",
+      "vendeur": "Pierre Bernard",
+      "email": "pierre@example.com",
+      "telephone": "06 34 56 78 90"
+    }
+  ]
+}

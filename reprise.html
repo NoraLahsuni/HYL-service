@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reprise - HYL Service</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <!-- HEADER -->
+<header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-car"></i> HYL Service</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">ACCUEIL</a></li>
+                <li><a href="acheter.html">ACHETER</a></li>
+                <li><a href="vendre.html">VENDRE</a></li>
+                <li><a href="reprise.html">REPRISE</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        PLUS <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+                        <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+                        <li><a href="admin.html"><i class="fas fa-info-circle"></i> Admin</a></li>
+                        
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+    <!-- PAGE HEADER LUXURY (comme vendre/acheter/contact) -->
+    <section class="page-header-luxury">
+        <div class="luxury-overlay"></div>
+        <div class="container">
+            <div class="luxury-header-content">
+                <span class="luxury-badge">
+                    <i class="fas fa-gift"></i> Évaluation Gratuite
+                </span>
+                <h1 class="luxury-title">
+                    <i class="fas fa-exchange-alt"></i>
+                    Service de Reprise
+                </h1>
+                <p class="luxury-subtitle">
+                    Obtenez le meilleur prix pour votre véhicule en quelques minutes
+                </p>
+                <div class="luxury-features">
+                    <div class="luxury-feature-item">
+                        <i class="fas fa-calculator"></i>
+                        <span>Estimation gratuite</span>
+                    </div>
+                    <div class="luxury-feature-item">
+                        <i class="fas fa-handshake"></i>
+                        <span>Prix équitable</span>
+                    </div>
+                    <div class="luxury-feature-item">
+                        <i class="fas fa-bolt"></i>
+                        <span>Réponse en 24h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="vendre-main">
+        <div class="container">
+            
+            <!-- SECTION: Comment ça marche -->
+            <section class="reprise-info">
+                <h3>Comment fonctionne la reprise ?</h3>
+                <div class="steps">
+                    <div class="step">
+                        <h4>Étape 1: Évaluation</h4>
+                        <p>Nous évaluons votre véhicule gratuitement selon son état, année, kilométrage et historique.</p>
+                    </div>
+                    <div class="step">
+                        <h4>Étape 2: Proposition</h4>
+                        <p>Nous vous proposons une valeur de reprise équitable et transparente.</p>
+                    </div>
+                    <div class="step">
+                        <h4>Étape 3: Échange</h4>
+                        <p>Échangez votre ancien véhicule contre une nouvelle voiture ou recevez le montant en espèces.</p>
+                    </div>
+                    <div class="step">
+                        <h4>Étape 4: Finalisation</h4>
+                        <p>Nous nous chargeons de tous les documents administratifs.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FORMULAIRE DE REPRISE -->
+            <form id="repriseForm" class="form-vente-luxury">
+                
+                <!-- SECTION 1: Informations du Véhicule -->
+                <div class="form-section-luxury">
+                    <div class="section-header-luxury">
+                        <div class="section-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="section-title-group">
+                            <h3>Informations du Véhicule</h3>
+                            <p>Renseignez les détails de votre voiture pour obtenir une estimation</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group-luxury">
+                            <label for="marque">
+                                <i class="fas fa-industry"></i>
+                                Marque
+                            </label>
+                            <input type="text" id="marque" placeholder="Ex: Mercedes, BMW, Audi..." required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="modele">
+                                <i class="fas fa-car-side"></i>
+                                Modèle
+                            </label>
+                            <input type="text" id="modele" placeholder="Ex: Classe C, Série 3..." required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="annee">
+                                <i class="fas fa-calendar-alt"></i>
+                                Année de Mise en Circulation
+                            </label>
+                            <input type="number" id="annee" placeholder="2020" min="1990" max="2026" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="kilometrage">
+                                <i class="fas fa-tachometer-alt"></i>
+                                Kilométrage (km)
+                            </label>
+                            <input type="number" id="kilometrage" placeholder="50000" min="0" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="carburant">
+                                <i class="fas fa-gas-pump"></i>
+                                Type de Carburant
+                            </label>
+                            <select id="carburant" required>
+                                <option value="">-- Sélectionner --</option>
+                                <option value="Essence">Essence</option>
+                                <option value="Diesel">Diesel</option>
+                                <option value="Électrique">Électrique</option>
+                                <option value="Hybride">Hybride</option>
+                                <option value="GPL">GPL</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="etat">
+                                <i class="fas fa-star"></i>
+                                État Général
+                            </label>
+                            <select id="etat" required>
+                                <option value="">-- Sélectionner --</option>
+                                <option value="Excellent">Excellent (Comme neuf)</option>
+                                <option value="Bon">Bon (Quelques traces d'usure)</option>
+                                <option value="Moyen">Moyen (Usure visible)</option>
+                                <option value="Mauvais">Mauvais (Nécessite des réparations)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group-luxury full-width">
+                        <label for="commentaires">
+                            <i class="fas fa-comment-dots"></i>
+                            Informations Complémentaires (Optionnel)
+                        </label>
+                        <textarea id="commentaires" rows="4" placeholder="Options, historique d'entretien, travaux récents, etc."></textarea>
+                    </div>
+                </div>
+
+                <!-- SECTION 2: Vos Coordonnées -->
+                <div class="form-section-luxury">
+                    <div class="section-header-luxury">
+                        <div class="section-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="section-title-group">
+                            <h3>Vos Coordonnées</h3>
+                            <p>Pour que nous puissions vous contacter avec votre estimation</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group-luxury">
+                            <label for="nom">
+                                <i class="fas fa-user-circle"></i>
+                                Nom Complet
+                            </label>
+                            <input type="text" id="nom" placeholder="Jean Dupont" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                Adresse Email
+                            </label>
+                            <input type="email" id="email" placeholder="jean.dupont@example.com" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="telephone">
+                                <i class="fas fa-phone"></i>
+                                Téléphone
+                            </label>
+                            <input type="tel" id="telephone" placeholder="+212 6 12 34 56 78" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="ville">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Ville
+                            </label>
+                            <input type="text" id="ville" placeholder="Casablanca">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bouton de soumission -->
+                <div class="form-submit-section">
+                    <button type="submit" class="btn-submit-luxury">
+                        <span class="btn-icon">
+                            <i class="fas fa-paper-plane"></i>
+                        </span>
+                        <span class="btn-text">Demander Mon Évaluation Gratuite</span>
+                        <span class="btn-shine"></span>
+                    </button>
+                    
+                    <p class="submit-info">
+                        <i class="fas fa-shield-alt"></i>
+                        Vos informations sont sécurisées et ne seront utilisées que pour l'évaluation
+                    </p>
+                </div>
+            </form>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-map-marker-alt"></i> Adresse</h4>
+                    <p>90, Boulevard My Slimane<br>Casablanca 20250, Maroc</p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-phone"></i> Téléphones</h4>
+                    <p><a href="tel:+212522112323">+212 5 22 11 23 23</a></p>
+                    <p><a href="tel:+212277765890">+212 2 77 65 80 90</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-envelope"></i> Email</h4>
+                    <p><a href="mailto:contact@hylservice.ma">contact@hylservice.ma</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-link"></i> Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="acheter.html">Acheter</a></li>
+                        <li><a href="vendre.html">Vendre</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HYL Service. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- DARK MODE -->
+    <button class="dark-toggle" id="darkBtn">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

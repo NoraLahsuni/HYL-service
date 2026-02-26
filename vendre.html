@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendre une Voiture - HYL Service</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- HEADER -->
+<header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-car"></i> HYL Service</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">ACCUEIL</a></li>
+                <li><a href="acheter.html">ACHETER</a></li>
+                <li><a href="vendre.html">VENDRE</a></li>
+                <li><a href="reprise.html">REPRISE</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        PLUS <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+                        <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+                        <li><a href="Admin.html"><i class="fas fa-info-circle"></i>Admin</a></li>
+                        
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+    <!-- PAGE HEADER LUXURY -->
+    <section class="page-header-luxury">
+        <div class="luxury-overlay"></div>
+        <div class="container">
+            <div class="luxury-header-content">
+                <span class="luxury-badge">
+                    <i class="fas fa-crown"></i> Service Premium
+                </span>
+                <h1 class="luxury-title">
+                    <i class="fas fa-tag"></i>
+                    Vendez Votre Voiture
+                </h1>
+                <p class="luxury-subtitle">
+                    Publiez votre annonce gratuitement et touchez des milliers d'acheteurs
+                </p>
+                <div class="luxury-features">
+                    <div class="luxury-feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Publication Gratuite</span>
+                    </div>
+                    <div class="luxury-feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Visibilité Maximale</span>
+                    </div>
+                    <div class="luxury-feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Vente Rapide</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="vendre-main">
+        <div class="container">
+            <form id="venteForm" class="form-vente-luxury">
+                
+                <!-- SECTION 1: Photos du Véhicule -->
+                <div class="form-section-luxury">
+                    <div class="section-header-luxury">
+                        <div class="section-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="section-title-group">
+                            <h3>Photos de Votre Véhicule</h3>
+                            <p>Ajoutez jusqu'à 8 photos de qualité pour attirer plus d'acheteurs</p>
+                        </div>
+                    </div>
+
+                    <!-- Zone d'upload d'images -->
+                    <div class="image-upload-zone">
+                        <div class="upload-box main-upload">
+                            <input type="file" id="mainImage" accept="image/*" class="file-input">
+                            <label for="mainImage" class="upload-label">
+                                <div class="upload-icon">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                </div>
+                                <h4>Photo Principale</h4>
+                                <p>Cliquez ou glissez-déposez</p>
+                                <span class="upload-hint">JPG, PNG, WEBP (Max 5MB)</span>
+                            </label>
+                            <div class="image-preview" id="mainPreview"></div>
+                        </div>
+
+                        <div class="secondary-uploads">
+                            <div class="upload-box">
+                                <input type="file" id="image1" accept="image/*" class="file-input">
+                                <label for="image1" class="upload-label">
+                                    <i class="fas fa-plus"></i>
+                                    <span>Photo 2</span>
+                                </label>
+                                <div class="image-preview" id="preview1"></div>
+                            </div>
+
+                            <div class="upload-box">
+                                <input type="file" id="image2" accept="image/*" class="file-input">
+                                <label for="image2" class="upload-label">
+                                    <i class="fas fa-plus"></i>
+                                    <span>Photo 3</span>
+                                </label>
+                                <div class="image-preview" id="preview2"></div>
+                            </div>
+
+                            <div class="upload-box">
+                                <input type="file" id="image3" accept="image/*" class="file-input">
+                                <label for="image3" class="upload-label">
+                                    <i class="fas fa-plus"></i>
+                                    <span>Photo 4</span>
+                                </label>
+                                <div class="image-preview" id="preview3"></div>
+                            </div>
+
+                            <div class="upload-box">
+                                <input type="file" id="image4" accept="image/*" class="file-input">
+                                <label for="image4" class="upload-label">
+                                    <i class="fas fa-plus"></i>
+                                    <span>Photo 5</span>
+                                </label>
+                                <div class="image-preview" id="preview4"></div>
+                            </div>
+
+                            <div class="upload-box">
+                                <input type="file" id="image5" accept="image/*" class="file-input">
+                                <label for="image5" class="upload-label">
+                                    <i class="fas fa-plus"></i>
+                                    <span>Photo 6</span>
+                                </label>
+                                <div class="image-preview" id="preview5"></div>
+                            </div>
+
+                            <div class="upload-box">
+                                <input type="file" id="image6" accept="image/*" class="file-input">
+                                <label for="image6" class="upload-label">
+                                    <i class="fas fa-plus"></i>
+                                    <span>Photo 7</span>
+                                </label>
+                                <div class="image-preview" id="preview6"></div>
+                            </div>
+
+                            <div class="upload-box">
+                                <input type="file" id="image7" accept="image/*" class="file-input">
+                                <label for="image7" class="upload-label">
+                                    <i class="fas fa-plus"></i>
+                                    <span>Photo 8</span>
+                                </label>
+                                <div class="image-preview" id="preview7"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="upload-tips">
+                        <h4><i class="fas fa-lightbulb"></i> Conseils pour de bonnes photos :</h4>
+                        <ul>
+                            <li>Photographiez votre véhicule sous tous les angles</li>
+                            <li>Utilisez la lumière naturelle du jour</li>
+                            <li>Nettoyez votre voiture avant la prise de vue</li>
+                            <li>Incluez des photos de l'intérieur et du tableau de bord</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- SECTION 2: Informations du Véhicule -->
+                <div class="form-section-luxury">
+                    <div class="section-header-luxury">
+                        <div class="section-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="section-title-group">
+                            <h3>Informations du Véhicule</h3>
+                            <p>Renseignez les caractéristiques techniques de votre voiture</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group-luxury">
+                            <label for="marque">
+                                <i class="fas fa-building"></i>
+                                Marque
+                            </label>
+                            <input type="text" id="marque" placeholder="Ex: Mercedes, BMW, Audi..." required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="modele">
+                                <i class="fas fa-car-side"></i>
+                                Modèle
+                            </label>
+                            <input type="text" id="modele" placeholder="Ex: Classe C, Série 3..." required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="annee">
+                                <i class="fas fa-calendar-alt"></i>
+                                Année
+                            </label>
+                            <input type="number" id="annee" placeholder="2020" min="1990" max="2026" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="prix">
+                                <i class="fas fa-euro-sign"></i>
+                                Prix (€)
+                            </label>
+                            <input type="number" id="prix" placeholder="15000" min="0" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="kilometrage">
+                                <i class="fas fa-tachometer-alt"></i>
+                                Kilométrage (km)
+                            </label>
+                            <input type="number" id="kilometrage" placeholder="50000" min="0" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="carburant">
+                                <i class="fas fa-gas-pump"></i>
+                                Carburant
+                            </label>
+                            <select id="carburant" required>
+                                <option value="">-- Sélectionner --</option>
+                                <option value="Essence">Essence</option>
+                                <option value="Diesel">Diesel</option>
+                                <option value="Électrique">Électrique</option>
+                                <option value="Hybride">Hybride</option>
+                                <option value="GPL">GPL</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="transmission">
+                                <i class="fas fa-cogs"></i>
+                                Transmission
+                            </label>
+                            <select id="transmission" required>
+                                <option value="">-- Sélectionner --</option>
+                                <option value="Manuelle">Manuelle</option>
+                                <option value="Automatique">Automatique</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="couleur">
+                                <i class="fas fa-palette"></i>
+                                Couleur
+                            </label>
+                            <input type="text" id="couleur" placeholder="Ex: Noir, Blanc, Gris...">
+                        </div>
+                    </div>
+
+                    <div class="form-group-luxury full-width">
+                        <label for="description">
+                            <i class="fas fa-align-left"></i>
+                            Description Détaillée
+                        </label>
+                        <textarea id="description" rows="6" placeholder="Décrivez votre véhicule : état général, équipements, historique d'entretien, options..."></textarea>
+                        <span class="char-count">0 / 1000 caractères</span>
+                    </div>
+                </div>
+
+                <!-- SECTION 3: Vos Informations -->
+                <div class="form-section-luxury">
+                    <div class="section-header-luxury">
+                        <div class="section-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="section-title-group">
+                            <h3>Vos Informations</h3>
+                            <p>Coordonnées pour que les acheteurs puissent vous contacter</p>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group-luxury">
+                            <label for="nom">
+                                <i class="fas fa-user-circle"></i>
+                                Nom Complet
+                            </label>
+                            <input type="text" id="nom" placeholder="Jean Dupont" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                Email
+                            </label>
+                            <input type="email" id="email" placeholder="jean.dupont@example.com" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="telephone">
+                                <i class="fas fa-phone"></i>
+                                Téléphone
+                            </label>
+                            <input type="tel" id="telephone" placeholder="+212 6 12 34 56 78" required>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="ville">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Ville
+                            </label>
+                            <input type="text" id="ville" placeholder="Casablanca">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bouton de soumission -->
+                <div class="form-submit-section">
+                    <button type="submit" class="btn-submit-luxury">
+                        <span class="btn-icon">
+                            <i class="fas fa-rocket"></i>
+                        </span>
+                        <span class="btn-text">Publier Mon Annonce</span>
+                        <span class="btn-shine"></span>
+                    </button>
+                    
+                    <p class="submit-info">
+                        <i class="fas fa-shield-alt"></i>
+                        Vos informations sont sécurisées et ne seront utilisées que pour la vente
+                    </p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-map-marker-alt"></i> Adresse</h4>
+                    <p>90, Boulevard My Slimane<br>Casablanca 20250, Maroc</p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-phone"></i> Téléphones</h4>
+                    <p><a href="tel:+212522112323">+212 5 22 11 23 23</a></p>
+                    <p><a href="tel:+212277765890">+212 2 77 65 80 90</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-envelope"></i> Email</h4>
+                    <p><a href="mailto:contact@hylservice.ma">contact@hylservice.ma</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-link"></i> Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="acheter.html">Acheter</a></li>
+                        <li><a href="reprise.html">Reprise</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HYL Service. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- DARK MODE -->
+    <button class="dark-toggle" id="darkBtn">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

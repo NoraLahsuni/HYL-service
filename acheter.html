@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acheter une Voiture - HYL Service</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!-- HEADER -->
+   <!-- HEADER -->
+<header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-car"></i> HYL Service</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">ACCUEIL</a></li>
+                <li><a href="acheter.html">ACHETER</a></li>
+                <li><a href="vendre.html">VENDRE</a></li>
+                <li><a href="reprise.html">REPRISE</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        PLUS <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+                        <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+                        <li><a href="Admin.html"><i class="fas fa-info-circle"></i>Admin</a></li>
+                       
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+    <!-- PAGE HEADER LUXURY -->
+    <section class="acheter-header-luxury">
+        <div class="acheter-header-overlay"></div>
+        <div class="container">
+            <div class="acheter-header-content">
+                <span class="acheter-badge">
+                    <i class="fas fa-certificate"></i> Véhicules Certifiés
+                </span>
+                <h1 class="acheter-title">
+                    <i class="fas fa-car"></i>
+                    Trouvez Votre Voiture Idéale
+                </h1>
+                <p class="acheter-subtitle">
+                    Plus de 500 véhicules inspectés, garantis et prêts à conduire
+                </p>
+                <div class="acheter-features">
+                    <div class="acheter-feature-item">
+                        <i class="fas fa-shield-check"></i>
+                        <span>Garantie 12 mois</span>
+                    </div>
+                    <div class="acheter-feature-item">
+                        <i class="fas fa-tools"></i>
+                        <span>Inspection 120 points</span>
+                    </div>
+                    <div class="acheter-feature-item">
+                        <i class="fas fa-truck"></i>
+                        <span>Livraison gratuite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTIQUES RAPIDES -->
+    <section class="quick-stats">
+        <div class="container">
+            <div class="stats-grid-quick">
+                <div class="stat-quick">
+                    <div class="stat-icon-quick">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="stat-info-quick">
+                        <h3>500+</h3>
+                        <p>Véhicules disponibles</p>
+                    </div>
+                </div>
+                <div class="stat-quick">
+                    <div class="stat-icon-quick">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info-quick">
+                        <h3>10K+</h3>
+                        <p>Clients satisfaits</p>
+                    </div>
+                </div>
+                <div class="stat-quick">
+                    <div class="stat-icon-quick">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-info-quick">
+                        <h3>4.9/5</h3>
+                        <p>Note moyenne</p>
+                    </div>
+                </div>
+                <div class="stat-quick">
+                    <div class="stat-icon-quick">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-info-quick">
+                        <h3>98%</h3>
+                        <p>Taux de satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="buy-page-luxury">
+        <div class="container">
+            <div class="buy-layout-luxury">
+                <!-- FILTERS SIDEBAR (LEFT) -->
+                <aside class="filters-sidebar-luxury">
+                    <div class="filters-header">
+                        <h3><i class="fas fa-sliders-h"></i> Filtres de Recherche</h3>
+                        <button class="btn-clear-filters" onclick="resetFilters()">
+                            <i class="fas fa-times"></i> Effacer tout
+                        </button>
+                    </div>
+                    
+                    <div class="filter-group-luxury">
+                        <label for="marque">
+                            <i class="fas fa-industry"></i>
+                            Marque
+                        </label>
+                        <select id="marque">
+                            <option value="">Toutes les marques</option>
+                            <option value="Mercedes">Mercedes-Benz</option>
+                            <option value="BMW">BMW</option>
+                            <option value="Audi">Audi</option>
+                            <option value="Volkswagen">Volkswagen</option>
+                            <option value="Toyota">Toyota</option>
+                            <option value="Renault">Renault</option>
+                            <option value="Peugeot">Peugeot</option>
+                            <option value="Dacia">Dacia</option>
+                            <option value="Volvo">Volvo</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group-luxury">
+                        <label for="modele">
+                            <i class="fas fa-car-side"></i>
+                            Modèle
+                        </label>
+                        <select id="modele">
+                            <option value="">Tous les modèles</option>
+                        </select>
+                    </div>
+
+                    <div class="price-range-group">
+                        <label>
+                            <i class="fas fa-euro-sign"></i>
+                            Fourchette de Prix
+                        </label>
+                        <div class="price-inputs">
+                            <input type="number" id="prixMin" placeholder="Min" min="0">
+                            <span class="price-separator">-</span>
+                            <input type="number" id="prixMax" placeholder="Max" min="0">
+                        </div>
+                        <div class="price-range-slider">
+                            <input type="range" id="priceRangeMin" min="0" max="100000" value="0" step="1000">
+                            <input type="range" id="priceRangeMax" min="0" max="100000" value="100000" step="1000">
+                        </div>
+                    </div>
+
+                    <div class="filter-group-luxury">
+                        <label for="annee">
+                            <i class="fas fa-calendar-alt"></i>
+                            Année
+                        </label>
+                        <select id="annee">
+                            <option value="">Toutes les années</option>
+                            <option value="2024">2024</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                            <option value="2021">2021</option>
+                            <option value="2020">2020</option>
+                            <option value="2019">2019</option>
+                            <option value="2018">2018</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group-luxury">
+                        <label for="carburant">
+                            <i class="fas fa-gas-pump"></i>
+                            Type de Carburant
+                        </label>
+                        <select id="carburant">
+                            <option value="">Tous les carburants</option>
+                            <option value="Essence">Essence</option>
+                            <option value="Diesel">Diesel</option>
+                            <option value="Électrique">Électrique</option>
+                            <option value="Hybride">Hybride</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group-luxury">
+                        <label for="transmission">
+                            <i class="fas fa-cogs"></i>
+                            Transmission
+                        </label>
+                        <select id="transmission">
+                            <option value="">Tous les types</option>
+                            <option value="Manuelle">Manuelle</option>
+                            <option value="Automatique">Automatique</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group-luxury">
+                        <label for="kilometrage">
+                            <i class="fas fa-tachometer-alt"></i>
+                            Kilométrage Max
+                        </label>
+                        <select id="kilometrage">
+                            <option value="">Tous</option>
+                            <option value="10000">- de 10,000 km</option>
+                            <option value="30000">- de 30,000 km</option>
+                            <option value="50000">- de 50,000 km</option>
+                            <option value="100000">- de 100,000 km</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-buttons-luxury">
+                        <button class="btn-filter-luxury" onclick="filtrerVoitures()">
+                            <i class="fas fa-search"></i>
+                            <span>Rechercher</span>
+                        </button>
+                        <button class="btn-reset-luxury" onclick="resetFilters()">
+                            <i class="fas fa-redo"></i>
+                            <span>Réinitialiser</span>
+                        </button>
+                    </div>
+
+                    <!-- Options de tri -->
+                    <div class="sort-options">
+                        <h4><i class="fas fa-sort"></i> Trier par</h4>
+                        <div class="sort-buttons">
+                            <button class="sort-btn active" data-sort="recent">
+                                <i class="fas fa-clock"></i> Plus récent
+                            </button>
+                            <button class="sort-btn" data-sort="price-asc">
+                                <i class="fas fa-arrow-up"></i> Prix croissant
+                            </button>
+                            <button class="sort-btn" data-sort="price-desc">
+                                <i class="fas fa-arrow-down"></i> Prix décroissant
+                            </button>
+                            <button class="sort-btn" data-sort="km">
+                                <i class="fas fa-road"></i> Kilométrage
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- CARS LISTING (RIGHT) -->
+                <section class="cars-section-luxury">
+                    <div class="cars-header-luxury">
+                        <div class="cars-header-left">
+                            <h2>Nos Véhicules</h2>
+                            <p id="resultCount">
+                                <i class="fas fa-spinner fa-spin"></i> Chargement des véhicules...
+                            </p>
+                        </div>
+                        <div class="view-toggle">
+                            <button class="view-btn active" data-view="grid">
+                                <i class="fas fa-th"></i>
+                            </button>
+                            <button class="view-btn" data-view="list">
+                                <i class="fas fa-list"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="cars-grid-luxury" id="carsList">
+                        <!-- Les voitures seront chargées par JavaScript -->
+                        <div class="loading-luxury">
+                            <div class="loading-spinner-luxury"></div>
+                            <p>Chargement des véhicules...</p>
+                        </div>
+                    </div>
+
+                    <!-- PAGINATION -->
+                    <div class="pagination-luxury" id="pagination">
+                        <!-- Les boutons de pagination seront générés par JS -->
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal for Car Details -->
+    <div id="carModal" class="modal-luxury">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content-luxury">
+            <button class="close-luxury" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="carDetails" class="car-modal-details-luxury">
+                <!-- Les détails de la voiture seront affichés ici -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-map-marker-alt"></i> Adresse</h4>
+                    <p>90, Boulevard My Slimane<br>Casablanca 20250, Maroc</p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-phone"></i> Téléphones</h4>
+                    <p><a href="tel:+212522112323">+212 5 22 11 23 23</a></p>
+                    <p><a href="tel:+212277765890">+212 2 77 65 80 90</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-envelope"></i> Email</h4>
+                    <p><a href="mailto:contact@hylservice.ma">contact@hylservice.ma</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4><i class="fas fa-link"></i> Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="vendre.html">Vendre</a></li>
+                        <li><a href="reprise.html">Reprise</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HYL Service. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- DARK MODE -->
+    <button class="dark-toggle" id="darkBtn">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
